@@ -1,0 +1,5 @@
+scenario,decisions,advised_other_market_pct,full_advice_gain_pct,full_advice_better_pct,full_advice_worse_pct
+"main (transport 3 UGX/kg/km, 1-month delay, jump guard on)",3109,54.1,15.01,47.8,10.9
+without the sudden-jump guard,3109,54.9,15.04,48.3,11.3
+transport cost doubled,3109,30.7,7.1,29.0,9.7
+no delay before selling at another market,3109,54.1,19.31,56.9,2.8
